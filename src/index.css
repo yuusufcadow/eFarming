@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+*{
+    font-family: "Outfit", sans-serif;
+}
+
+.partner-loop {
+  display: flex;
+  width: max-content;
+  animation: partner-loop-animation 35s linear infinite;
+  will-change: transform;
+}
+
+.partner-loop-group {
+  width: max-content;
+}
+
+@keyframes partner-loop-animation {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}

@@ -6,6 +6,7 @@ import Principles from '../components/about/Principles'
 import Stats from '../components/about/Stats'
 import WhoWeAre from '../components/about/WhoWeAre'
 import Footer from '../components/Footer'
+import ClientTestimonials from '../components/Testimonials'
 
 function About() {
   return (
@@ -16,6 +17,7 @@ function About() {
         <LookingAhead/>
         <Principles/>
         <Stats/>
+        <ClientTestimonials/>
         <Footer/>
     </div>
   )
